@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-labelledby="title desc">
+<title id="title">Yahya Abid</title><desc id="desc">Data Science and Applied AI. Data Engineering and Business Intelligence.</desc>
+<rect width="1280" height="320" fill="#111820"/>
+<path d="M72 63.5h44" stroke="#70E3BE" stroke-width="3"/>
+<text x="70" y="150" fill="#F4F5EF" font-family="Manrope, Arial, sans-serif" font-size="76" font-weight="700">Yahya Abid</text>
+<text x="74" y="205" fill="#70E3BE" font-family="Inter, Arial, sans-serif" font-size="31">Data Science &amp; Applied AI</text>
+<text x="75" y="251" fill="#A1ABB5" font-family="IBM Plex Mono, Consolas, monospace" font-size="18">Data Engineering · Business Intelligence</text>
+<rect x="967" y="104" width="225" height="118" fill="none" stroke="#354750" stroke-width="2"/>
+<path d="M988 184h50" stroke="#354750" stroke-width="2"/>
+<path d="M1038 163h89v-33" stroke="#70E3BE" stroke-width="2" fill="none"/>
+<circle cx="1127" cy="132" r="6" fill="#70E3BE"/>
+<circle cx="1038" cy="163" r="5" fill="#70E3BE"/>
+<circle cx="992.5" cy="132.5" r="2.5" fill="#354750"/>
+</svg>
